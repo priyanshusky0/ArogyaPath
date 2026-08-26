@@ -1,0 +1,98 @@
+name: arogya_path
+description: "ArogyaPath — find mobile healthcare vans across Delhi NCR."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # English and Hindi. Strings live in lib/l10n/*.arb and the lookup class is
+  # generated at build time, so a missing translation is a compile-time gap
+  # rather than a string that quietly stays English.
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+
+  cupertino_icons: ^1.0.8
+
+  # Plays the branded ArogyaPath splash video.
+  video_player: ^2.9.2
+
+  # Map surface for van discovery. Kept behind `VanMapView` so the tile
+  # provider can be swapped for Google Maps without touching any screen.
+  flutter_map: ^8.3.1
+  latlong2: ^0.10.1
+
+  # Dials helplines and hands directions to the phone's maps app.
+  url_launcher: ^6.3.2
+
+  # A public user's name and photo, kept on their own phone only.
+  shared_preferences: ^2.5.5
+  image_picker: ^1.2.2
+
+  # The public user's own position, so "near you" means what it says.
+  geolocator: ^14.0.2
+
+  # Turns those coordinates into the name of the locality someone is
+  # standing in. Uses the phone's own geocoder (Android Geocoder, iOS
+  # CLGeocoder), so there is no server of ours and no API key.
+  geocoding: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Drives the real app on a device or simulator, so the flows are exercised
+  # against real plugins — location, preferences, the splash decoder — rather
+  # than against mocks that always agree with us.
+  integration_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/
+
+  fonts:
+    # Brand + UI face. Humanist-geometric, matches the splash wordmark.
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/Manrope-400.ttf
+          weight: 400
+        - asset: assets/fonts/Manrope-500.ttf
+          weight: 500
+        - asset: assets/fonts/Manrope-600.ttf
+          weight: 600
+        - asset: assets/fonts/Manrope-700.ttf
+          weight: 700
+        - asset: assets/fonts/Manrope-800.ttf
+          weight: 800
+    # Data face — van IDs, tokens, coordinates, timings.
+    - family: IBMPlexMono
+      fonts:
+        - asset: assets/fonts/IBMPlexMono-400.ttf
+          weight: 400
+        - asset: assets/fonts/IBMPlexMono-500.ttf
+          weight: 500
+        - asset: assets/fonts/IBMPlexMono-600.ttf
+          weight: 600
+
+# App launcher icon, generated from the brand pin.
+# Regenerate with: dart run flutter_launcher_icons
+flutter_launcher_icons:
+  image_path: "tool/icon/icon.png"
+  android: true
+  adaptive_icon_background: "#234565"
+  adaptive_icon_foreground: "tool/icon/icon_foreground.png"
+  ios: true
+  remove_alpha_ios: true

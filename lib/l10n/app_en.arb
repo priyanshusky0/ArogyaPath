@@ -1,0 +1,282 @@
+{
+  "@@locale": "en",
+  "appName": "ArogyaPath",
+  "tagline": "Path to Healthcare",
+  "welcomeTitle": "Choose how you want to continue",
+  "welcomeBlurb": "ArogyaPath shows you where mobile healthcare vans are, what they treat and when they arrive.",
+  "publicUser": "Public user",
+  "publicUserBlurb": "Find vans, services and timings near you.",
+  "noSignInNeeded": "No sign-in needed",
+  "staffSignIn": "STAFF SIGN-IN",
+  "vanOperator": "Van operator",
+  "vanOperatorBlurb": "Run today's duty on your van.",
+  "adminOrganisation": "Admin / Organisation",
+  "adminOrganisationBlurb": "Manage vans, staff, routes and reports.",
+  "signIn": "Sign in",
+  "signOut": "Sign out",
+  "done": "Done",
+  "cancel": "Cancel",
+  "save": "Save",
+  "retry": "Try again",
+  "settings": "Settings",
+  "skip": "Skip",
+  "seeAll": "See all",
+  "workEmail": "Work email",
+  "password": "Password",
+  "emailHint": "name@organisation.org",
+  "passwordHint": "Your account password",
+  "continueWithGoogle": "Continue with Google",
+  "or": "or",
+  "forgotPassword": "Forgot your password?",
+  "signInToVan": "Sign in to your van",
+  "signInToVanBlurb": "Your assignment, route and schedule for today are waiting.",
+  "signInToOrg": "Sign in to your organisation",
+  "signInToOrgBlurb": "Oversee your vans, operators, routes and reports.",
+  "navHome": "Home",
+  "navVans": "Vans",
+  "navAwareness": "Awareness",
+  "navMe": "Me",
+  "navDuty": "Duty",
+  "navRoute": "Route",
+  "navQueue": "Queue",
+  "navOverview": "Overview",
+  "navPartners": "Partners",
+  "homeHeadline": "Care is close by",
+  "homeSubtitle": "Find mobile healthcare services near you.",
+  "services": "Services",
+  "nearestVan": "Nearest van",
+  "vansNearYou": "Vans near you",
+  "viewOnMap": "View on map",
+  "findingYou": "Finding you...",
+  "openTo": "Open to {time}",
+  "@openTo": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "closedToday": "Closed today",
+  "onABreak": "On a break",
+  "kmAway": "{distance} km away",
+  "@kmAway": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "directions": "Directions",
+  "serviceGeneral": "General check-up",
+  "serviceHiv": "HIV testing",
+  "serviceMedicines": "Free medicines",
+  "serviceMotherChild": "Mother & child",
+  "onDuty": "On duty",
+  "offDuty": "Off duty",
+  "startDuty": "Start duty",
+  "endDuty": "End duty",
+  "yourShift": "Your shift",
+  "whereYouAre": "Where you are",
+  "todaysAssignment": "Today's assignment",
+  "fullRoute": "Full route",
+  "moveToNextStop": "Move to next stop",
+  "readinessTitle": "Medical readiness check",
+  "readinessBlurb": "Confirm the van is ready before you go on duty.",
+  "confirmedCount": "{done} of {total} confirmed",
+  "@confirmedCount": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "language": "Language",
+  "languageEnglish": "English",
+  "languageHindi": "हिंदी",
+  "languageBlurb": "Choose the language for the whole app.",
+  "signOutTitle": "Sign out of ArogyaPath?",
+  "signOutBody": "Your shift stops and this van is hidden from the public app. You will need your email and password to sign back in.",
+  "staySignedIn": "Stay signed in",
+  "locationOff": "Location is switched off on this phone.",
+  "locationDenied": "Showing vans around central Delhi instead.",
+  "locationApproximate": "Your phone is only sharing an approximate location. Switch on precise location for ArogyaPath to see exact distances.",
+  "turnOn": "Turn on",
+  "googleNotConnected": "Google sign-in is not connected yet. Use your email and password.",
+  "tileServices": "Services",
+  "tileFlagged": "Flagged",
+  "tileNextToken": "Next token",
+  "tileWaiting": "Waiting",
+  "tileStops": "Stops",
+  "closeTheDay": "Close the day",
+  "startDutyFirst": "Start duty to register patients and share your location.",
+  "sharingLocation": "Your location is being shared. The public app shows this van as running.",
+  "notSharingLocation": "Location sharing is off. This van is hidden from the public app.",
+  "noVanAssigned": "No van assigned",
+  "noVanAssignedBlurb": "Your organisation has not rostered you on a van today.",
+  "route": "Route",
+  "shift": "Shift",
+  "stops": "Stops",
+  "todaysQueue": "Today's queue",
+  "nowServing": "Now serving",
+  "nobodyWaiting": "Nobody waiting",
+  "registerPatient": "Register patient",
+  "completed": "Completed",
+  "noShow": "No show",
+  "waiting": "Waiting",
+  "registered": "Registered",
+  "equipmentStatus": "Equipment status",
+  "todaysServices": "Today's services",
+  "liveLocation": "Live location",
+  "help": "Help",
+  "emergency": "Emergency",
+  "staffSignInRow": "Staff sign-in",
+  "notifications": "Notifications",
+  "feedback": "Feedback",
+  "profile": "Profile",
+  "catGeneralCheckup": "General check-up",
+  "catMaternalChild": "Mother & child",
+  "catHivTesting": "HIV testing",
+  "catTbScreening": "TB screening",
+  "catImmunisation": "Immunisation",
+  "catChronicCare": "Diabetes & BP",
+  "catEyeCare": "Eye care",
+  "catDentalCare": "Dental care",
+  "catMentalHealth": "Mental health",
+  "catLabTests": "Lab tests",
+  "catPharmacy": "Free medicines",
+  "catCounselling": "Counselling",
+  "vanStatusOnDuty": "Seeing patients",
+  "vanStatusEnRoute": "On the way",
+  "vanStatusOnBreak": "On a break",
+  "vanStatusOffDuty": "Not running today",
+  "vanShortOpen": "Open",
+  "vanShortMoving": "Moving",
+  "vanShortBreak": "Break",
+  "vanShortClosed": "Closed",
+  "orgNgo": "NGO",
+  "orgGovernment": "Government",
+  "orgHospital": "Hospital outreach",
+  "purposePublic": "Find a healthcare van near you",
+  "purposeOperator": "Run today's duty on your van",
+  "purposeAdmin": "Manage vans, staff and services",
+  "stopDone": "Done",
+  "stopHereNow": "Here now",
+  "stopNext": "Next",
+  "topicServiceQuality": "Quality of care",
+  "topicWaitingTime": "Waiting time",
+  "topicStaffBehaviour": "Staff behaviour",
+  "topicMedicines": "Medicines available",
+  "topicTiming": "Van arrived on time",
+  "topicInformation": "Information in the app",
+  "feedbackAboutApp": "ArogyaPath app",
+  "kindEmergency": "Emergency",
+  "kindHealth": "Health advice",
+  "kindWomen": "Women",
+  "kindChild": "Children",
+  "kindMental": "Mental health",
+  "kindHiv": "HIV & sexual health",
+  "bloodBank": "Blood bank",
+  "bloodBankSubtitle": "With AIIMS, across Delhi NCR.",
+  "bloodFabTooltip": "Blood bank, with AIIMS",
+  "bloodPartnerWith": "In partnership with",
+  "bloodPartnerName": "All India Institute of Medical Sciences",
+  "bloodPartnerNote": "Every unit is collected, tested and issued at an AIIMS licensed blood centre.",
+  "bloodIntentDonate": "I can give blood",
+  "bloodIntentReceive": "I need blood",
+  "bloodYourGroup": "Your blood group",
+  "bloodWhichGroup": "Which group do you need?",
+  "bloodGroupHelpDonate": "Not sure? Leave it blank. AIIMS types every donation before it is used.",
+  "bloodGroupHelpReceive": "It is printed on the patient's hospital card.",
+  "bloodRhPositive": "positive",
+  "bloodRhNegative": "negative",
+  "bloodUniversalDonor": "Universal donor. Your red cells can be given to anyone.",
+  "bloodUniversalRecipient": "You can be given any group.",
+  "bloodStockPlenty": "Well stocked",
+  "bloodStockAdequate": "Available",
+  "bloodStockLow": "Running low",
+  "bloodStockCritical": "Out of stock",
+  "bloodAvailability": "Availability right now",
+  "bloodNetworkStock": "{units} units across {centres} AIIMS centres",
+  "@bloodNetworkStock": {
+    "placeholders": {
+      "units": {
+        "type": "int"
+      },
+      "centres": {
+        "type": "int"
+      }
+    }
+  },
+  "bloodUnitsHeld": "{units} units",
+  "@bloodUnitsHeld": {
+    "placeholders": {
+      "units": {
+        "type": "int"
+      }
+    }
+  },
+  "bloodNoStockHere": "None of this group here",
+  "bloodAlsoWorks": "These also work for {group}",
+  "@bloodAlsoWorks": {
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "bloodAlsoWorksNote": "Compatible groups on an AIIMS shelf right now. A counter can issue any of them.",
+  "bloodUpdatedAgo": "Updated {minutes} min ago",
+  "@bloodUpdatedAgo": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "bloodRequestUnits": "Request units",
+  "bloodCallCounter": "Call AIIMS",
+  "bloodWalkIn": "Walk in",
+  "bloodCamps": "Where you can give",
+  "bloodCampsNote": "AIIMS collection teams set up beside our vans, so you give blood where you already are. Nothing to book and no form to fill in — bring a photo ID, eat before you come, and drink water.",
+  "bloodWithVan": "With van {vanId}",
+  "@bloodWithVan": {
+    "placeholders": {
+      "vanId": {
+        "type": "String"
+      }
+    }
+  },
+  "bloodEligibility": "Before you give",
+  "bloodEligibleAge": "Aged 18 to 65",
+  "bloodEligibleWeight": "Weigh more than 45 kg",
+  "bloodEligibleGap": "At least 90 days since you last gave",
+  "bloodEligibleWell": "Well today, with no fever and no antibiotics",
+  "bloodEligibilityNote": "AIIMS checks your haemoglobin and blood pressure first. Giving takes about ten minutes, and one bag can be split between three patients.",
+  "bloodYourName": "Your name",
+  "bloodMobile": "Mobile number",
+  "bloodPickGroupFirst": "Pick a blood group first",
+  "bloodPickCentreFirst": "Pick a centre first",
+  "bloodUnitsNeeded": "Units needed",
+  "bloodRequestRaised": "Request raised",
+  "bloodShowAtCounter": "Show this at the AIIMS counter",
+  "bloodRequestNextSteps": "AIIMS has your request. Their counter will call you to confirm the units and the paperwork the hospital needs.",
+  "bloodBackToBank": "Back to the blood bank",
+  "bloodNotificationRequestTitle": "AIIMS has your blood request",
+  "bloodNotificationRequestBody": "AIIMS is checking {units} units of {group} for you. Your reference is {reference}.",
+  "@bloodNotificationRequestBody": {
+    "placeholders": {
+      "units": {
+        "type": "int"
+      },
+      "group": {
+        "type": "String"
+      },
+      "reference": {
+        "type": "String"
+      }
+    }
+  }
+}

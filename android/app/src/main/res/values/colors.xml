@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches the first frame of the ArogyaPath splash video so the OS launch
+         window and the video hand off without a white flash. -->
+    <color name="arogya_splash_background">#CEC6BE</color>
+	<color name="ic_launcher_background">#234565</color>
+</resources>
